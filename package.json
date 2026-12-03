@@ -1,0 +1,11 @@
+{
+  "name": "hanchen.wang",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "subset-font": "^2.10.0"
+  }
+}
