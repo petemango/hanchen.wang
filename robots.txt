@@ -1,6 +1,7 @@
 # People and search engines are welcome.
 User-agent: *
 Allow: /
+Disallow: /src/
 
 # AI scrapers are not.
 User-agent: GPTBot
